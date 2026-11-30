@@ -3,4 +3,24 @@ Allow: /
 Disallow: /admin/
 Disallow: /content/
 
+# Robots des assistants IA (ChatGPT, Claude, Perplexity, Gemini, Copilot...) : accès autorisé
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: anthropic-ai
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Bingbot
+User-agent: CCBot
+User-agent: meta-externalagent
+User-agent: MistralAI-User
+Allow: /
+Disallow: /admin/
+Disallow: /content/
+
 Sitemap: https://lcv-amo.fr/sitemap.xml
