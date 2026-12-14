@@ -3,12 +3,9 @@ title: "Devis de travaux : les 7 points à vérifier avant de signer"
 slug: "devis-de-travaux-les-7-points-a-verifier-avant-de-signer"
 date: 2026-12-14
 category: "Actualités"
-excerpt: "Cas réel anonymisé : la climatisation d'une salle des fêtes. Par Fanny Prieto, Présidente de La Clef de Voûte. Une commune souhaite climatiser sa salle des fête…"
+excerpt: "Une commune souhaite climatiser sa salle des fêtes. Elle demande des prix et reçoit deux offres : • Entreprise A : 10 000 € pour l'installation de deux climatis…"
 cover: "content/uploads/devis-de-travaux-les-7-points-a-verifier-avant-de-signer-vignette.jpg"
 ---
-
-Cas réel anonymisé : la climatisation d'une salle des fêtes. 
-Par Fanny Prieto, Présidente de La Clef de Voûte.
 
 Une commune souhaite climatiser sa salle des fêtes. Elle demande des prix et reçoit deux offres :
 • Entreprise A : 10 000 € pour l'installation de deux climatiseurs monosplit.
@@ -18,12 +15,14 @@ Le réflexe est naturel : 6 000 € d'écart, soit 60 % de plus. Beaucoup de dé
 
 Ce que dit vraiment chaque devis : 
 L'offre A installe deux appareils. Chacun refroidit une zone limitée, depuis un seul point de soufflage. Dans une grande salle où l'on se rassemble, où l'on danse, où l'on sert un repas pour plusieurs dizaines de personnes, deux points de soufflage laissent des zones tièdes, des courants d'air gênants près des appareils, et une température qui monte vite quand la salle se remplit.
+
 L'offre B installe quatre unités intérieures reliées à une unité extérieure. L'air frais est réparti en plusieurs points de la salle, la température est plus homogène et chaque unité peut être réglée selon l'usage : une réunion à vingt personnes n'a pas les mêmes besoins qu'un banquet de cent convives.
 À l'arrivée, la commune n'achète pas « de la climatisation ». Elle achète, selon l'offre, un rafraîchissement partiel ou un confort réparti dans toute la salle.
 
-Le vrai problème : la question n'était pas assez précise
+Le vrai problème : la question n'était pas assez précise.
 
 Aucune des deux entreprises n'a mal travaillé. Chacune a répondu à la demande telle qu'elle était posée : « un prix pour de la climatisation ». Sans objectif chiffré, chaque entreprise a dimensionné à sa façon, et certaines ont un intérêt évident à proposer le devis le plus bas pour décrocher le marché.
+
 Une demande de prix efficace précise :
 • le volume et la surface de la salle à traiter ;
 • l'usage : nombre de personnes présentes, fréquence, événements types (banquets, bals, associations) ;
